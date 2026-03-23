@@ -1,0 +1,6 @@
+{"type": "session_start", "t": 0.0, "note": "Test session"}
+{"type": "browser_started", "url": "https://example.com", "t": 1.0}
+{"type": "mouse_move", "x": 100, "y": 200, "t": 1.05}
+{"type": "mouse_move", "x": 105, "y": 205, "t": 1.10}
+{"type": "browser_snapshot", "reason": "initial", "meta": {"url": "https://example.com/", "title": "Example Domain", "viewport": {"w": 1440, "h": 900}, "scroll": {"x": 0, "y": 0}, "active_tag": "BODY"}, "elements": [{"idx": 0, "tag": "a", "role": "link", "label": "Learn more", "bbox": {"x": 288, "y": 214, "width": 82, "height": 19}, "focused": false, "attrs": {"href": "https://iana.org/domains/example"}}], "t": 1.12}
+{"type": "mouse_click", "x": 330, "y": 223, "button": "Button.left", "pressed": true, "t": 1.2}

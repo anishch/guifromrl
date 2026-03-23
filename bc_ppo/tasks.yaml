@@ -1,0 +1,44 @@
+# Task manifest for PPO browser env.
+# Each task: task_id, instruction, start_url, allowed_domains, max_steps.
+# success_checker and progress_rules are resolved by task_id in checkers.py.
+
+- task_id: "18"
+  instruction: "Find the movie Saving Private Ryan on Amazon or Prime Video."
+  start_url: "https://www.amazon.com"
+  allowed_domains: ["amazon.com", "primevideo.com"]
+  max_steps: 50
+  # success: page contains "Saving Private Ryan" OR search box contains it
+  # progress_1: first time on amazon/primevideo; progress_2: target text/query appears
+
+- task_id: "19"
+  instruction: "Find the Hasan Minhaj White House Correspondents video on YouTube."
+  start_url: "https://www.youtube.com"
+  allowed_domains: ["youtube.com"]
+  max_steps: 50
+  # success: page contains "Hasan Minhaj" AND "White House Correspondents"
+  # progress_1: on youtube; progress_2: target text appears
+
+# Placeholder entries for MVP set 1, 2, 3, 11 (fill start_url and checkers when ready)
+- task_id: "1"
+  instruction: "Task 1 (placeholder)."
+  start_url: "https://example.com"
+  allowed_domains: ["example.com"]
+  max_steps: 30
+
+- task_id: "2"
+  instruction: "Task 2 (placeholder)."
+  start_url: "https://example.com"
+  allowed_domains: ["example.com"]
+  max_steps: 30
+
+- task_id: "3"
+  instruction: "Task 3 (placeholder)."
+  start_url: "https://example.com"
+  allowed_domains: ["example.com"]
+  max_steps: 30
+
+- task_id: "11"
+  instruction: "Task 11 (placeholder)."
+  start_url: "https://example.com"
+  allowed_domains: ["example.com"]
+  max_steps: 30

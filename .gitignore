@@ -1,0 +1,14 @@
+events.jsonl
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+
+# Large generated / local run outputs (not for GitHub)
+end_to_end_out/
+end_to_end_final_out/
+behavior_cloning/current_work/final_code/playwright_user_data/
